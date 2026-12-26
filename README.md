@@ -39,9 +39,9 @@ Adding files defaults to *add and replace*: new files are added, changed files w
 
 ## Download
 
-Builds are published on the [Releases](https://github.com/zudar/Movesee-Rar/releases) page (binaries are not committed to the repository):
+The [Releases](https://github.com/zudar/Movesee-Rar/releases) page carries the source archive. Prebuilt binaries are **not** committed to the repository — build them locally with the scripts in [Build from source](#build-from-source) (they are not attached as release assets because each one is larger than GitHub's 64 MiB browser-upload limit).
 
-| Build | File | Size | Notes |
+| Build | File produced by the scripts | Size | Notes |
 | --- | --- | --- | --- |
 | Installer | `MoveSee-Rar-Setup-1.0.0.exe` | ~82 MB | Per-user install (no admin), desktop + Start menu shortcuts, uninstaller, Explorer context menu |
 | Portable | `MoveSee-Rar-Portable-1.0.0.exe` | ~75 MB | Single exe, no registry writes; self-extracts to `%TEMP%\MoveSee-Rar` on first run (3–8 s) |

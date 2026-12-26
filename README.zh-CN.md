@@ -39,9 +39,9 @@
 
 ## 下载
 
-安装包发布在 [Releases](https://github.com/zudar/Movesee-Rar/releases) 页面（二进制文件不入库）：
+[Releases](https://github.com/zudar/Movesee-Rar/releases) 页面提供源码包。可执行文件**不入库**，请按[从源码构建](#从源码构建)一节用脚本本地打包（三个可执行产物都大于 GitHub 网页上传的 64 MiB 上限，因此没有附成 Release 资产）。
 
-| 形态 | 文件 | 大小 | 特点 |
+| 形态 | 脚本产出的文件 | 大小 | 特点 |
 | --- | --- | --- | --- |
 | 安装版 | `MoveSee-Rar-Setup-1.0.0.exe` | 约 82 MB | 装到当前用户目录（不需要管理员），建桌面/开始菜单快捷方式，有卸载程序，注册资源管理器右键菜单 |
 | 便携版 | `MoveSee-Rar-Portable-1.0.0.exe` | 约 75 MB | 单文件 exe，不写注册表；首次启动自解压到 `%TEMP%\MoveSee-Rar`，约 3~8 秒 |

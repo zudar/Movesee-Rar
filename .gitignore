@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/*.ico.bak
+
+# archives produced locally
+*.zip
+*.7z
+*.rar
+
+# keep bundled engine binaries
+!engine/7z.exe
+!engine/7z.dll
+!engine/Rar.exe
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log
+npm-debug.log*

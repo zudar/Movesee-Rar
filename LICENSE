@@ -1,0 +1,49 @@
+MoveSee Rar — Personal Use License
+=================================
+
+Copyright (c) 2026 MoveSee
+
+This software is released for PERSONAL USE ONLY.
+
+Permissions
+-----------
+You are free to:
+  * use this software for your own personal, non-commercial purposes;
+  * read, modify and build the source code for your own personal use;
+  * share an unmodified copy with friends or family for their personal use,
+    provided this license file is kept with the copy.
+
+Conditions
+----------
+  * Commercial use is NOT permitted. You may not sell, rent, license or
+    otherwise use this software (or a modified version of it) as part of a
+    product or service offered for payment, or inside a company for
+    business operations, without prior written permission from the author.
+  * Redistribution of modified versions is NOT permitted without prior
+    written permission from the author.
+  * You may not remove or alter this license, the copyright notice, or the
+    notices of bundled third-party components.
+
+Third-party components
+----------------------
+This package bundles third-party software that keeps its own license:
+
+  * 7-Zip 25.01 (7z.exe, 7z.dll) — GNU LGPL, see engine/7-Zip-License.txt
+  * WinRAR 6.24 console (Rar.exe) — proprietary shareware of win.rar GmbH,
+    see engine/WinRAR-License.txt. Rar.exe may be used for private purposes
+    during WinRAR's trial terms; commercial use of Rar.exe requires a
+    WinRAR license. If you need to redistribute commercially, obtain a
+    rarreg.key or let users install WinRAR themselves.
+  * Electron and other npm dependencies — see their respective licenses.
+
+No warranty
+-----------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Always keep independent backups of important data: no archiver is a backup
+solution, and using this software on irreplaceable files is at your own risk.

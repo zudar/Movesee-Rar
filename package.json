@@ -1,0 +1,78 @@
+{
+  "name": "movsee-rar",
+  "productName": "MoveSee Rar",
+  "version": "1.0.0",
+  "description": "仿 WinRAR 操作方式的压缩/解压工具（7z / zip / tar / rar，内置 7-Zip 与 RAR 引擎）",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "icon": "node tools/make-icon.js",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --win nsis --x64"
+  },
+  "author": {
+    "name": "MoveSee",
+    "email": "admin@movsee.example"
+  },
+  "license": "MIT",
+  "files": [
+    "main.js",
+    "preload.js",
+    "archive.js",
+    "renderer/**",
+    "engine/**"
+  ],
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.movsee.rar",
+    "productName": "MoveSee Rar",
+    "copyright": "Copyright © 2026 MoveSee",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "asar": false,
+    "compression": "maximum",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/app.ico",
+      "signAndEditExecutable": false,
+      "artifactName": "MoveSee-Rar-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "MoveSee-Rar-Portable-${version}.${ext}",
+      "unpackDirName": "MoveSee-Rar"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "MoveSee Rar",
+      "installerIcon": "app.ico",
+      "uninstallerIcon": "app.ico",
+      "installerHeaderIcon": "app.ico",
+      "artifactName": "MoveSee-Rar-Setup-${version}.${ext}",
+      "include": "build/installer.nsh",
+      "installerLanguages": [
+        "zh_CN",
+        "en_US"
+      ],
+      "displayLanguageSelector": true,
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}
